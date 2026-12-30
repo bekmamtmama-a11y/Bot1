@@ -1,3 +1,6 @@
 aiogram>=3.13,<4
-aiohttp>=3.10,<4
-python-dotenv>=1.0,<2
+aiohttp>=3.9
+python-dotenv>=1.0
+opentele>=1.11
+telethon>=1.36
+cryptg>=0.4
