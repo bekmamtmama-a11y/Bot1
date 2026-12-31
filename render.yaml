@@ -1,24 +1,16 @@
 services:
   - type: web
-    name: c2-desk
+    name: nft-bot
     runtime: python
     plan: free
-    buildCommand: pip install -r requirements.txt
-    startCommand: python app.py
-    healthCheckPath: /
-    autoDeploy: true
+    buildCommand: pip install --no-cache-dir -r requirements.txt
+    startCommand: python bot.py
     envVars:
       - key: BOT_TOKEN
         sync: false
       - key: ADMIN_ID
         sync: false
-      - key: C2_KEY
-        sync: false
-      - key: PORT
-        value: 8080
       - key: SESSIONS_DIR
-        value: /opt/render/project/src/sessions
-      - key: SCR_PATH
-        value: /opt/render/project/src/video.mp4.scr
+        value: ./sessions
       - key: PYTHON_VERSION
         value: 3.11.9
